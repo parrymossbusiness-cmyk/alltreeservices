@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="All Tree Services">
+  <rect width="64" height="64" fill="#0b2339"/>
+  <circle cx="32" cy="22" r="15" fill="#174f42"/>
+  <path d="M32 34v18M22 52h20" fill="none" stroke="#fcfaf6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M21 25c5 4 16 4 22 0" fill="none" stroke="#e9773e" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "All Tree Services",
+  "short_name": "All Tree",
+  "description": "Tree removal, trimming, pruning, stump grinding and storm cleanup.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fcfaf6",
+  "theme_color": "#0b2339",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
